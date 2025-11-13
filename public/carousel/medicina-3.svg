@@ -1,0 +1,65 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#007BBF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#28A745;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#007BBF;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="heart" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8f9fa;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="400" fill="url(#bg3)"/>
+  
+  <!-- Heart Shape -->
+  <path d="M 400 180 C 380 160, 340 160, 340 200 C 340 240, 400 280, 400 280 C 400 280, 460 240, 460 200 C 460 160, 420 160, 400 180 Z" fill="url(#heart)" stroke="white" stroke-width="4"/>
+  
+  <!-- Heart Beat Line -->
+  <path d="M 150 200 L 200 200 L 220 150 L 240 250 L 260 100 L 280 300 L 300 200 L 350 200" stroke="white" stroke-width="4" fill="none"/>
+  <path d="M 450 200 L 500 200 L 520 150 L 540 250 L 560 100 L 580 300 L 600 200 L 650 200" stroke="white" stroke-width="4" fill="none"/>
+  
+  <!-- Medical Clipboard -->
+  <rect x="100" y="80" width="120" height="160" fill="white" stroke="#007BBF" stroke-width="3" rx="8"/>
+  <rect x="140" y="60" width="40" height="20" fill="#007BBF" rx="4"/>
+  <circle cx="160" cy="70" r="3" fill="white"/>
+  
+  <!-- Clipboard Content -->
+  <line x1="120" y1="110" x2="200" y2="110" stroke="#007BBF" stroke-width="2"/>
+  <line x1="120" y1="130" x2="190" y2="130" stroke="#28A745" stroke-width="2"/>
+  <line x1="120" y1="150" x2="180" y2="150" stroke="#007BBF" stroke-width="2"/>
+  <line x1="120" y1="170" x2="195" y2="170" stroke="#28A745" stroke-width="2"/>
+  <line x1="120" y1="190" x2="175" y2="190" stroke="#007BBF" stroke-width="2"/>
+  <line x1="120" y1="210" x2="185" y2="210" stroke="#28A745" stroke-width="2"/>
+  
+  <!-- Medical Pills -->
+  <ellipse cx="600" cy="120" rx="25" ry="15" fill="white"/>
+  <ellipse cx="650" cy="140" rx="20" ry="12" fill="white"/>
+  <ellipse cx="680" cy="100" rx="18" ry="10" fill="white"/>
+  
+  <!-- Pill Details -->
+  <line x1="580" y1="120" x2="620" y2="120" stroke="#007BBF" stroke-width="2"/>
+  <line x1="635" y1="140" x2="665" y2="140" stroke="#28A745" stroke-width="2"/>
+  <circle cx="680" cy="100" r="3" fill="#007BBF"/>
+  
+  <!-- Medical Syringe -->
+  <rect x="550" y="280" width="80" height="15" fill="white" stroke="#007BBF" stroke-width="2" rx="7"/>
+  <rect x="630" y="285" width="20" height="5" fill="#28A745"/>
+  <polygon points="650,285 660,287 650,292" fill="#007BBF"/>
+  <circle cx="545" cy="287" r="5" fill="white" stroke="#007BBF" stroke-width="2"/>
+  
+  <!-- Decorative Medical Crosses -->
+  <rect x="250" y="320" width="30" height="8" fill="rgba(255,255,255,0.6)" rx="4"/>
+  <rect x="261" y="309" width="8" height="30" fill="rgba(255,255,255,0.6)" rx="4"/>
+  
+  <rect x="700" y="300" width="25" height="6" fill="rgba(255,255,255,0.4)" rx="3"/>
+  <rect x="709" y="291" width="6" height="25" fill="rgba(255,255,255,0.4)" rx="3"/>
+  
+  <!-- Floating Particles -->
+  <circle cx="300" cy="80" r="4" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="500" cy="60" r="6" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="750" cy="150" r="5" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="50" cy="300" r="7" fill="rgba(255,255,255,0.2)"/>
+</svg>

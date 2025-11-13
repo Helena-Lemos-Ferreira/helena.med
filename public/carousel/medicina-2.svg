@@ -1,0 +1,60 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#28A745;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#007BBF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="flask" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#e3f2fd;stop-opacity:0.9" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="400" fill="url(#bg2)"/>
+  
+  <!-- Laboratory Flask -->
+  <path d="M 300 120 L 300 180 L 250 280 L 350 280 Z" fill="url(#flask)" stroke="white" stroke-width="4"/>
+  <rect x="290" y="100" width="20" height="30" fill="url(#flask)" stroke="white" stroke-width="3"/>
+  <circle cx="300" cy="95" r="8" fill="white"/>
+  
+  <!-- Liquid in Flask -->
+  <path d="M 260 260 L 340 260 L 330 240 L 270 240 Z" fill="#28A745" opacity="0.7"/>
+  
+  <!-- Test Tubes -->
+  <rect x="450" y="150" width="15" height="120" fill="url(#flask)" stroke="white" stroke-width="2" rx="7"/>
+  <rect x="480" y="140" width="15" height="130" fill="url(#flask)" stroke="white" stroke-width="2" rx="7"/>
+  <rect x="510" y="160" width="15" height="110" fill="url(#flask)" stroke="white" stroke-width="2" rx="7"/>
+  
+  <!-- Liquid in Test Tubes -->
+  <rect x="452" y="220" width="11" height="48" fill="#007BBF" opacity="0.8" rx="5"/>
+  <rect x="482" y="210" width="11" height="58" fill="#28A745" opacity="0.8" rx="5"/>
+  <rect x="512" y="230" width="11" height="38" fill="#dc3545" opacity="0.8" rx="5"/>
+  
+  <!-- Microscope -->
+  <ellipse cx="600" cy="280" rx="40" ry="15" fill="white"/>
+  <rect x="590" y="200" width="20" height="80" fill="white"/>
+  <circle cx="600" cy="190" r="25" fill="white"/>
+  <circle cx="600" cy="190" r="15" fill="#007BBF"/>
+  <rect x="580" y="170" width="40" height="10" fill="white"/>
+  
+  <!-- DNA Helix -->
+  <path d="M 150 150 Q 180 130 210 150 Q 240 170 270 150" stroke="white" stroke-width="6" fill="none"/>
+  <path d="M 150 170 Q 180 190 210 170 Q 240 150 270 170" stroke="white" stroke-width="6" fill="none"/>
+  <circle cx="150" cy="150" r="4" fill="white"/>
+  <circle cx="180" cy="140" r="4" fill="white"/>
+  <circle cx="210" cy="150" r="4" fill="white"/>
+  <circle cx="240" cy="160" r="4" fill="white"/>
+  <circle cx="270" cy="150" r="4" fill="white"/>
+  
+  <!-- Decorative Molecules -->
+  <circle cx="650" cy="120" r="15" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="670" cy="110" r="10" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="630" cy="100" r="8" fill="rgba(255,255,255,0.25)"/>
+  <line x1="650" y1="120" x2="670" y2="110" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+  <line x1="650" y1="120" x2="630" y2="100" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+  
+  <!-- Medical Plus -->
+  <rect x="100" y="300" width="60" height="15" fill="white" rx="7"/>
+  <rect x="122" y="278" width="15" height="60" fill="white" rx="7"/>
+</svg>
